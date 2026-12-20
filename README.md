@@ -1,7 +1,5 @@
 # CSE220-Shift-Swap-and-Employee-Scheduling-
 ## Pranav Shrestha - Git details
-# CSE220-Shift-Swap-and-Employee-Scheduling-
-## Pranav Shrestha - Git details
 
 - **Student ID:** 115209
 - **GitHub username:** [pvshrestha](https://github.com/pvshrestha)
